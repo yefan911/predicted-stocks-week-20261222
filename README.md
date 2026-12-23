@@ -1,5 +1,9 @@
 # Harbor Week Momentum
 
+[![make.fun · predicted-stocks-week-01](https://make.fun/badge/predicted-stocks-week-01.svg)](https://make.fun/bounty/predicted-stocks-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
+[![rank](https://make.fun/badge/predicted-stocks-week-01/yefan911/predicted-stocks-week-20261222/rank.svg)](https://make.fun/bounty/predicted-stocks-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
+[![reward](https://make.fun/badge/predicted-stocks-week-01/yefan911/predicted-stocks-week-20261222/reward.svg)](https://make.fun/bounty/predicted-stocks-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
+
 Live paper-trading entry for Make.fun **predicted-stocks-week-01** on
 predicted.gg: five NYSE sessions (Dec 23, 24, 28, 29, 30 2026), scored by
 annualised MPPM(gamma = 10) with a cash-par floor.
